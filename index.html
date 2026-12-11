@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Matthew Zhou Photography</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Shared navigation -->
+  <header class="site-header"><a class="brand" href="index.html">MATTHEW ZHOU <small>PHOTOGRAPHY</small></a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="gallery.html">Collections</a><a href="about.html">About</a></nav></header>
+  <main>
+    <!-- Featured photograph and introduction -->
+    <section class="wrap hero editorial-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Matthew Zhou / A photographic collection</p>
+        <h1>Between Light<br>&amp; Shadow</h1>
+        <p>Places, perspectives, and passing moments. A visual exploration of the way light changes the world around us.</p>
+        <a class="button" href="gallery.html">Explore the collection →</a>
+      </div>
+      <figure><a class="photo-link" href="images/photo-07.webp" data-title="Golden Manhattan" aria-label="View Golden Manhattan"><img src="images/photo-07.webp" alt="Golden Manhattan" loading="lazy"></a><figcaption>Golden Manhattan <span class="photo-description">New York / Urban &amp; Architecture</span></figcaption></figure>
+    </section>
+    <!-- Collection statistics -->
+    <section class="wrap stats" aria-label="Collection overview">
+      <div><strong>46</strong><p>Photographs</p></div><div><strong>03</strong><p>Photography series</p></div><div><strong>01</strong><p>Personal perspective</p></div>
+    </section>
+    <!-- Three collection previews -->
+    <section class="wrap">
+      <p class="eyebrow">The collections / 01–03</p><h2>Three ways of seeing.</h2>
+      <div class="previews">
+        <article><a class="photo-link" href="images/photo-01.webp" data-title="The New Yorker" aria-label="View The New Yorker"><img src="images/photo-01.webp" alt="The New Yorker" loading="lazy"></a><p class="eyebrow">01 / The built world</p><h3>Urban &amp; Architecture</h3><p>City skylines, historic buildings, and the geometry of built spaces.</p><a class="text-link" href="gallery.html#series-1">View series →</a></article>
+        <article><a class="photo-link" href="images/photo-14.webp" data-title="Winter Blue" aria-label="View Winter Blue"><img src="images/photo-14.webp" alt="Winter Blue" loading="lazy"></a><p class="eyebrow">02 / The unexpected</p><h3>Moments &amp; Experiences</h3><p>Small encounters, cultural details, and memorable scenes from the road.</p><a class="text-link" href="gallery.html#series-2">View series →</a></article>
+        <article><a class="photo-link" href="images/photo-18.webp" data-title="A Window of Blue" aria-label="View A Window of Blue"><img src="images/photo-18.webp" alt="A Window of Blue" loading="lazy"></a><p class="eyebrow">03 / The natural world</p><h3>Nature &amp; Landscapes</h3><p>Natural forms, open horizons, water, and wildlife.</p><a class="text-link" href="gallery.html#series-3">View series →</a></article>
+      </div>
+    </section>
+    <!-- Featured photographs -->
+    <section class="wrap ruled"><p class="eyebrow">From the archive</p><h2>Across different horizons.</h2><p>Three scenes, each shaped by a different kind of light.</p><div class="previews"><figure><a class="photo-link" href="images/photo-36.webp" data-title="Palace Reflected" aria-label="View Palace Reflected"><img src="images/photo-36.webp" alt="Palace Reflected" loading="lazy"></a><figcaption>Palace Reflected<span class="photo-description">A palace mirrored in still water.</span></figcaption></figure><figure><a class="photo-link" href="images/photo-27.webp" data-title="Bridge in the Fog" aria-label="View Bridge in the Fog"><img src="images/photo-27.webp" alt="Bridge in the Fog" loading="lazy"></a><figcaption>Bridge in the Fog<span class="photo-description">A red bridge disappearing into the fog.</span></figcaption></figure><figure><a class="photo-link" href="images/photo-42.webp" data-title="Victoria Harbour" aria-label="View Victoria Harbour"><img src="images/photo-42.webp" alt="Victoria Harbour" loading="lazy"></a><figcaption>Victoria Harbour<span class="photo-description">City lights reflected across the harbor.</span></figcaption></figure></div><a class="button" href="gallery.html">See all 46 photographs →</a></section>
+    <!-- Closing statement -->
+    <section class="wrap closing"><p class="eyebrow">Behind the lens</p><h2>Photography is a way<br>to pay attention.</h2><p>From the lines of a city skyline to the curves of a sandstone canyon, the collection looks for details that are easy to overlook.</p><a class="text-link" href="about.html">About the photographer →</a></section>
+  </main>
+  <!-- Full photograph viewer -->
+  <dialog id="viewer">
+<button aria-label="Close photograph" id="close-viewer">
+     ×
+    </button>
+<img alt="" id="large-photo"/>
+<p id="photo-title">
+</p>
+</dialog>
+  <!-- Shared footer -->
+  <footer><span>Matthew Zhou / Photography</span><span>Between Light &amp; Shadow</span></footer>
+</body>
+</html>
